@@ -1,6 +1,6 @@
 # Steps
 
-1. Create a branch for your proof of concept e.g. `task/FP-1234-thing-to-review`.
+1. Create a branch for your proof of concept e.g. `poc/FP-1234-thing-to-review`.
 1. Create a pull request via URL* (not GitHub interface):
 
     ```
