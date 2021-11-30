@@ -1,0 +1,1 @@
+This repo exists to review proof of concept additions to a pure Django CMS setup.
